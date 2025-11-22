@@ -1,1 +1,1 @@
-Hello branche1
+Hello branche1 et branche2 - Conflit résolu !
